@@ -1,0 +1,3 @@
+A pixel has a value of 180, and the threshold is set to 150.
+
+Since 180 > 150, the pixel value becomes 255 after binary thresholding.
